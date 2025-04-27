@@ -37,3 +37,7 @@
 11. Se inserta la información requerida de la tarjeta.
 12. Se guarda y actualiza el menú de métodos de pago con esta nueva tarjeta.
 
+## Documento PDF con las vistas basadas en el flujo mostrado 
+https://github.com/user-attachments/files/19927569/VISUALIZACION.DE.MOCKUPS.pdf
+
+
