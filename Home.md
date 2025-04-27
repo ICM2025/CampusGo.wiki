@@ -33,7 +33,8 @@ Por lo tanto, hay un espacio para la creación de un “Marketplace Universitari
 
 ## Documentos con la planeación del proyecto y la presentación de este 
 
-[(Presentación)Propuesta Proyecto campusGo.pdf](https://github.com/user-attachments/files/19927570/Propuesta.Proyecto.campusGo.pdf)
-[(Documento CampusGo_1era_Iteracion-1.pdf)](https://github.com/user-attachments/files/19927568/CampusGo_1era_Iteracion-1.pdf)
+[(Presentación) Propuesta Proyecto campusGo.pdf](https://github.com/user-attachments/files/19927570/Propuesta.Proyecto.campusGo.pdf)
+
+[(Documento) CampusGo_1era_Iteracion-1.pdf](https://github.com/user-attachments/files/19927568/CampusGo_1era_Iteracion-1.pdf)
 
 
