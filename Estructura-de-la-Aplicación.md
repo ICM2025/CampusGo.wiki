@@ -72,4 +72,6 @@
 * Chat → Mensaje → Cada chat contiene múltiples mensajes. 
 * Material → Transacción → Cada transacción está asociada a un material. 
 * Ubicación → Usuario y Material → Se usa para geolocalización en tiempo real. 
-* Usuario → Notificaciones → Los usuarios reciben alertas sobre nuevos mensajes o actualizaciones de pedidos.
+* Usuario → Notificaciones → Los usuarios reciben alertas sobre nuevos mensajes o actualizaciones de pedidos. 
+
+![Diagrama campus Go](https://github.com/user-attachments/assets/aa9673f4-9915-4239-9ea9-f111057f6021)
