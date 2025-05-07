@@ -37,4 +37,7 @@ Por lo tanto, hay un espacio para la creación de un “Marketplace Universitari
 
 [(Documento) CampusGo_1era_Iteracion-1.pdf](https://github.com/user-attachments/files/19927568/CampusGo_1era_Iteracion-1.pdf)
 
+[CAMPUSGO - Ver2.0.pdf](https://github.com/user-attachments/files/20079139/CAMPUSGO.-.Ver2.0.pdf)
+
+[FEATURES-1.pdf](https://github.com/user-attachments/files/20079138/FEATURES-1.pdf)
 
